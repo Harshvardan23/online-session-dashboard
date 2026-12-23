@@ -1,0 +1,750 @@
+calendar_date,Session_date,Session_start_time,Session_end_time,Session_minutes,Session_duration,Attendance,Youtube_trainer_id,Youtube_cohort_id,Youtube_course_id,Youtube_module_id,Youtube_status_id,Youtube_Course,Youtube_Module,Status,Youtube_party_id,Youtube_trainer_name
+2026-12-11,2026-12-11,11:00 AM,12:00 PM,60,1 hour,NULL,264,234,171,21,1674,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Draft,19554,Ananya Das
+2026-12-11,2026-12-11,8:00 PM,9:00 PM,60,1 hour,NULL,97878,126,162,135,1674,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Draft,202404,Rajesh Gupta
+2026-12-11,2026-12-11,8:00 PM,9:00 PM,60,1 hour,NULL,121698,45,171,51,1674,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Draft,257187,Ritesh Kulkarni
+2026-12-10,2026-12-10,10:00 AM,11:00 AM,60,1 hour,NULL,264,231,99,84,1674,B.Voc- Cloud Systems (3 Years),Information Visualization,Draft,19554,Ananya Das
+2026-12-10,2026-12-10,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,171,36,1674,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Draft,202404,Rajesh Gupta
+2026-12-10,2026-12-10,11:00 AM,12:00 PM,60,1 hour,NULL,115362,234,162,126,1674,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Draft,238092,Amol Patil
+2026-12-10,2026-12-10,7:00 PM,8:00 PM,60,1 hour,NULL,264,249,99,84,1674,B.Voc- Cloud Systems (3 Years),Information Visualization,Draft,19554,Ananya Das
+2026-12-10,2026-12-10,8:00 PM,9:00 PM,60,1 hour,NULL,97878,285,171,36,1674,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Draft,202404,Rajesh Gupta
+2026-12-10,2026-12-10,8:00 PM,9:00 PM,60,1 hour,NULL,115362,246,162,126,1674,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Draft,238092,Amol Patil
+2026-12-09,2026-12-09,11:00 AM,12:00 PM,60,1 hour,NULL,115362,120,162,135,1674,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Draft,238092,Amol Patil
+2026-12-09,2026-12-09,8:00 PM,9:00 PM,60,1 hour,NULL,104475,126,171,51,1674,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Draft,213885,Rohan Verma
+2026-12-09,2026-12-09,8:00 PM,9:00 PM,60,1 hour,NULL,121698,45,171,51,1674,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Draft,257187,Ritesh Kulkarni
+2026-12-08,2026-12-08,10:00 AM,11:00 AM,60,1 hour,NULL,97878,231,99,84,1602,B.Voc- Cloud Systems (3 Years),Information Visualization,Planned,202404,Rajesh Gupta
+2026-12-08,2026-12-08,11:00 AM,12:00 PM,60,1 hour,NULL,104475,231,171,51,1674,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Draft,213885,Rohan Verma
+2026-12-08,2026-12-08,11:00 AM,12:00 PM,60,1 hour,NULL,115362,120,162,84,1674,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Draft,238092,Amol Patil
+2026-12-08,2026-12-08,8:00 PM,9:00 PM,60,1 hour,NULL,97878,249,99,84,1602,B.Voc- Cloud Systems (3 Years),Information Visualization,Planned,202404,Rajesh Gupta
+2026-12-08,2026-12-08,8:00 PM,9:00 PM,60,1 hour,NULL,115362,126,162,84,1674,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Draft,238092,Amol Patil
+2026-12-07,2026-12-07,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,171,36,1602,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Planned,202404,Rajesh Gupta
+2026-12-07,2026-12-07,11:00 AM,12:00 PM,60,1 hour,NULL,115362,231,162,39,1674,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Draft,238092,Amol Patil
+2026-12-07,2026-12-07,8:00 PM,9:00 PM,60,1 hour,9,97878,285,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,202404,Rajesh Gupta
+2026-12-07,2026-12-07,8:00 PM,9:00 PM,60,1 hour,3,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-12-07,2026-12-07,8:00 PM,9:00 PM,60,1 hour,NULL,115362,249,162,39,1674,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Draft,238092,Amol Patil
+2026-12-07,2026-12-07,8:00 PM,9:00 PM,60,1 hour,NULL,121698,234,162,126,1602,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Planned,257187,Ritesh Kulkarni
+2026-12-06,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-12-05,2026-12-05,11:00 AM,12:00 PM,60,1 hour,2,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-12-05,2026-12-05,8:00 PM,9:00 PM,60,1 hour,5,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-12-04,2026-12-04,11:00 AM,12:00 PM,60,1 hour,3,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-12-04,2026-12-04,8:00 PM,9:00 PM,60,1 hour,5,97878,126,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202404,Rajesh Gupta
+2026-12-04,2026-12-04,8:00 PM,9:00 PM,60,1 hour,9,121698,45,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-12-03,2026-12-03,10:00 AM,11:00 AM,60,1 hour,1,264,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-12-03,2026-12-03,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202404,Rajesh Gupta
+2026-12-03,2026-12-03,11:00 AM,12:00 PM,60,1 hour,12,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-12-03,2026-12-03,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-12-03,2026-12-03,8:00 PM,9:00 PM,60,1 hour,NULL,97878,285,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202404,Rajesh Gupta
+2026-12-03,2026-12-03,8:00 PM,9:00 PM,60,1 hour,19,115362,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-12-02,2026-12-02,8:00 PM,9:00 PM,60,1 hour,6,104475,246,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-12-02,2026-12-02,8:00 PM,9:00 PM,60,1 hour,10,121698,249,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-12-01,2026-12-01,10:00 AM,11:00 AM,60,1 hour,9,97878,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,202404,Rajesh Gupta
+2026-12-01,2026-12-01,11:00 AM,12:00 PM,60,1 hour,5,104475,231,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-12-01,2026-12-01,11:00 AM,12:00 PM,60,1 hour,21,115362,120,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,238092,Amol Patil
+2026-12-01,2026-12-01,7:00 PM,8:00 PM,60,1 hour,9,97878,249,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,202404,Rajesh Gupta
+2026-12-01,2026-12-01,8:00 PM,9:00 PM,60,1 hour,7,115362,126,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,238092,Amol Patil
+2026-11-30,2026-11-30,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,202404,Rajesh Gupta
+2026-11-30,2026-11-30,11:00 AM,12:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-30,2026-11-30,8:00 PM,9:00 PM,60,1 hour,5,97878,285,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,202404,Rajesh Gupta
+2026-11-30,2026-11-30,8:00 PM,9:00 PM,60,1 hour,15,115362,249,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-11-30,2026-11-30,8:30 PM,9:30 PM,60,1 hour,11,115362,231,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-11-29,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-28,2026-11-28,11:00 AM,12:00 PM,60,1 hour,1,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-28,2026-11-28,8:00 PM,9:00 PM,60,1 hour,1,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-27,2026-11-27,11:00 AM,12:00 PM,60,1 hour,1,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-11-27,2026-11-27,8:00 PM,9:00 PM,60,1 hour,7,97878,120,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202404,Rajesh Gupta
+2026-11-27,2026-11-27,8:00 PM,9:00 PM,60,1 hour,2,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-11-26,2026-11-26,10:00 AM,11:00 AM,60,1 hour,1,264,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-11-26,2026-11-26,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,9,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-3],Conducted,202404,Rajesh Gupta
+2026-11-26,2026-11-26,11:00 AM,12:00 PM,60,1 hour,16,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-11-26,2026-11-26,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-11-26,2026-11-26,8:00 PM,9:00 PM,60,1 hour,15,97878,285,171,9,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-3],Conducted,202404,Rajesh Gupta
+2026-11-26,2026-11-26,8:00 PM,9:00 PM,60,1 hour,NULL,115362,246,162,126,1602,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Planned,238092,Amol Patil
+2026-11-25,2026-11-25,11:00 AM,12:00 PM,60,1 hour,4,104475,126,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-25,2026-11-25,8:00 PM,9:00 PM,60,1 hour,23,115362,126,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,238092,Amol Patil
+2026-11-25,2026-11-25,8:00 PM,9:00 PM,60,1 hour,1,121698,45,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-11-24,2026-11-24,10:00 AM,11:00 AM,60,1 hour,7,97878,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,202404,Rajesh Gupta
+2026-11-24,2026-11-24,11:00 AM,12:00 PM,60,1 hour,1,104475,231,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-24,2026-11-24,7:00 PM,8:00 PM,60,1 hour,5,97878,249,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,202404,Rajesh Gupta
+2026-11-24,2026-11-24,8:00 PM,9:00 PM,60,1 hour,4,115362,126,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,238092,Amol Patil
+2026-11-23,2026-11-23,10:00 AM,11:00 AM,60,1 hour,9,97878,42,171,9,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-3],Conducted,202404,Rajesh Gupta
+2026-11-23,2026-11-23,11:00 AM,12:00 PM,60,1 hour,1,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-23,2026-11-23,8:00 PM,9:00 PM,60,1 hour,9,97878,285,171,9,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-3],Conducted,202404,Rajesh Gupta
+2026-11-23,2026-11-23,8:00 PM,9:00 PM,60,1 hour,13,115362,249,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-11-23,2026-11-23,8:00 PM,9:00 PM,60,1 hour,9,121698,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,257187,Ritesh Kulkarni
+2026-11-22,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-21,2026-11-21,11:00 AM,12:00 PM,60,1 hour,1,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-21,2026-11-21,8:00 PM,9:00 PM,60,1 hour,1,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-20,2026-11-20,11:00 AM,12:00 PM,60,1 hour,2,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-11-20,2026-11-20,8:00 PM,9:00 PM,60,1 hour,10,97878,126,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202404,Rajesh Gupta
+2026-11-20,2026-11-20,8:00 PM,9:00 PM,60,1 hour,11,121698,45,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-11-19,2026-11-19,10:00 AM,11:00 AM,60,1 hour,3,264,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-11-19,2026-11-19,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,171,9,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-3],Cancelled,202404,Rajesh Gupta
+2026-11-19,2026-11-19,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-11-19,2026-11-19,8:00 PM,9:00 PM,60,1 hour,13,97878,285,171,9,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-3],Conducted,202404,Rajesh Gupta
+2026-11-18,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-17,2026-11-17,10:00 AM,11:00 AM,60,1 hour,5,97878,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,202404,Rajesh Gupta
+2026-11-17,2026-11-17,7:00 PM,8:00 PM,60,1 hour,8,97878,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,202404,Rajesh Gupta
+2026-11-16,2026-11-16,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-11-16,2026-11-16,11:00 AM,12:00 PM,60,1 hour,1,122586,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-11-16,2026-11-16,8:00 PM,9:00 PM,60,1 hour,6,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-11-15,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-14,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-13,2026-11-13,11:00 AM,12:00 PM,60,1 hour,3,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-11-13,2026-11-13,11:00 AM,12:00 PM,60,1 hour,24,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-11-13,2026-11-13,8:00 PM,9:00 PM,60,1 hour,7,115362,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-11-13,2026-11-13,8:00 PM,9:00 PM,60,1 hour,9,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-11-12,2026-11-12,10:00 AM,11:00 AM,60,1 hour,1,264,231,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-11-12,2026-11-12,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-11-12,2026-11-12,11:00 AM,12:00 PM,60,1 hour,1,122586,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-11-12,2026-11-12,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,84,1605,B.Voc- Cloud Systems (3 Years),Information Visualization,Conducted,19554,Ananya Das
+2026-11-12,2026-11-12,8:00 PM,9:00 PM,60,1 hour,NULL,97878,285,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-11-11,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-10,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-09,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-08,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-11-07,2026-11-07,11:00 AM,12:00 PM,60,1 hour,1,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-07,2026-11-07,11:00 AM,12:00 PM,60,1 hour,1,122586,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-11-07,2026-11-07,8:00 PM,9:00 PM,60,1 hour,1,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-06,2026-11-06,11:00 AM,12:00 PM,60,1 hour,3,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-11-06,2026-11-06,11:00 AM,12:00 PM,60,1 hour,8,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-11-06,2026-11-06,8:00 PM,9:00 PM,60,1 hour,13,97878,126,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202404,Rajesh Gupta
+2026-11-06,2026-11-06,8:00 PM,9:00 PM,60,1 hour,9,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-11-06,2026-11-06,8:00 PM,9:00 PM,60,1 hour,1,122586,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-11-05,2026-11-05,10:00 AM,11:00 AM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-11-05,2026-11-05,10:00 AM,11:00 AM,60,1 hour,7,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-11-05,2026-11-05,11:00 AM,12:00 PM,60,1 hour,1,122586,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-11-05,2026-11-05,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-11-05,2026-11-05,8:00 PM,9:00 PM,60,1 hour,7,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-11-05,2026-11-05,8:00 PM,9:00 PM,60,1 hour,10,115362,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-11-04,2026-11-04,11:00 AM,12:00 PM,60,1 hour,11,115362,120,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,238092,Amol Patil
+2026-11-04,2026-11-04,11:00 AM,12:00 PM,60,1 hour,1,122586,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-11-04,2026-11-04,8:00 PM,9:00 PM,60,1 hour,8,104475,126,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-04,2026-11-04,8:00 PM,9:00 PM,60,1 hour,9,115362,126,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,238092,Amol Patil
+2026-11-04,2026-11-04,8:00 PM,9:00 PM,60,1 hour,8,121698,45,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-11-03,2026-11-03,11:00 AM,12:00 PM,60,1 hour,17,115362,120,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,238092,Amol Patil
+2026-11-03,2026-11-03,7:00 PM,8:00 PM,60,1 hour,3,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-11-03,2026-11-03,8:00 PM,9:00 PM,60,1 hour,3,104475,231,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-03,2026-11-03,8:00 PM,9:00 PM,60,1 hour,14,115362,126,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,238092,Amol Patil
+2026-11-03,2026-11-03,8:30 PM,9:30 PM,60,1 hour,8,121698,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,257187,Ritesh Kulkarni
+2026-11-02,2026-11-02,11:00 AM,12:00 PM,60,1 hour,6,115362,231,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-11-02,2026-11-02,11:00 AM,12:00 PM,60,1 hour,1,122586,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-11-02,2026-11-02,8:00 PM,9:00 PM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-11-02,2026-11-02,8:00 PM,9:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-11-02,2026-11-02,8:00 PM,9:00 PM,60,1 hour,2,115362,249,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-11-01,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-31,2026-10-31,11:00 AM,12:00 PM,60,1 hour,2,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-31,2026-10-31,11:00 AM,12:00 PM,60,1 hour,1,122586,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-31,2026-10-31,8:00 PM,9:00 PM,60,1 hour,5,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-30,2026-10-30,11:00 AM,12:00 PM,60,1 hour,2,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-10-30,2026-10-30,11:00 AM,12:00 PM,60,1 hour,7,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-30,2026-10-30,11:00 AM,12:00 PM,60,1 hour,1,122586,120,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,258870,Deepak Verma
+2026-10-30,2026-10-30,8:00 PM,9:00 PM,60,1 hour,14,97878,126,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202404,Rajesh Gupta
+2026-10-30,2026-10-30,8:00 PM,9:00 PM,60,1 hour,13,115362,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-30,2026-10-30,8:00 PM,9:00 PM,60,1 hour,1,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-10-30,2026-10-30,8:00 PM,9:00 PM,60,1 hour,1,122586,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-29,2026-10-29,10:00 AM,11:00 AM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-29,2026-10-29,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-29,2026-10-29,11:00 AM,12:00 PM,60,1 hour,1,122586,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-29,2026-10-29,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-29,2026-10-29,8:00 PM,9:00 PM,60,1 hour,6,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-28,2026-10-28,11:00 AM,12:00 PM,60,1 hour,1,122586,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-10-28,2026-10-28,8:00 PM,9:00 PM,60,1 hour,8,104475,126,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-28,2026-10-28,8:00 PM,9:00 PM,60,1 hour,9,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-10-27,2026-10-27,10:00 AM,11:00 AM,60,1 hour,NULL,97878,231,99,81,1608,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Cancelled,202404,Rajesh Gupta
+2026-10-27,2026-10-27,11:00 AM,12:00 PM,60,1 hour,1,104475,231,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-27,2026-10-27,7:00 PM,8:00 PM,60,1 hour,4,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-10-26,2026-10-26,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-26,2026-10-26,11:00 AM,12:00 PM,60,1 hour,5,121698,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,257187,Ritesh Kulkarni
+2026-10-26,2026-10-26,11:00 AM,12:00 PM,60,1 hour,3,122586,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-10-26,2026-10-26,8:00 PM,9:00 PM,60,1 hour,8,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-26,2026-10-26,8:00 PM,9:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-25,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-24,2026-10-24,11:00 AM,12:00 PM,60,1 hour,2,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-24,2026-10-24,11:00 AM,12:00 PM,60,1 hour,10,122586,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-24,2026-10-24,8:00 PM,9:00 PM,60,1 hour,1,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-23,2026-10-23,11:00 AM,12:00 PM,60,1 hour,3,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-10-23,2026-10-23,11:00 AM,12:00 PM,60,1 hour,2,122586,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,258870,Deepak Verma
+2026-10-23,2026-10-23,8:00 PM,9:00 PM,60,1 hour,8,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-10-23,2026-10-23,8:00 PM,9:00 PM,60,1 hour,7,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-10-23,2026-10-23,8:00 PM,9:00 PM,60,1 hour,NULL,122586,246,171,21,1608,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Cancelled,258870,Deepak Verma
+2026-10-22,2026-10-22,10:00 AM,11:00 AM,60,1 hour,1,264,9,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-22,2026-10-22,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-22,2026-10-22,11:00 AM,12:00 PM,60,1 hour,16,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-22,2026-10-22,11:00 AM,12:00 PM,60,1 hour,1,122586,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-22,2026-10-22,7:00 PM,8:00 PM,60,1 hour,1,264,45,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-22,2026-10-22,8:00 PM,9:00 PM,60,1 hour,NULL,97878,285,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-10-22,2026-10-22,8:00 PM,9:00 PM,60,1 hour,16,115362,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-21,2026-10-21,11:00 AM,12:00 PM,60,1 hour,25,115362,120,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-21,2026-10-21,11:00 AM,12:00 PM,60,1 hour,1,122586,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-10-21,2026-10-21,8:00 PM,9:00 PM,60,1 hour,NULL,97878,285,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-10-21,2026-10-21,8:00 PM,9:00 PM,60,1 hour,3,104475,126,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,213885,Rohan Verma
+2026-10-21,2026-10-21,8:00 PM,9:00 PM,60,1 hour,6,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-10-20,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-19,2026-10-19,11:00 AM,12:00 PM,60,1 hour,14,115362,231,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-19,2026-10-19,11:00 AM,12:00 PM,60,1 hour,2,121698,126,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,257187,Ritesh Kulkarni
+2026-10-19,2026-10-19,8:00 PM,9:00 PM,60,1 hour,NULL,115362,249,162,126,1608,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Cancelled,238092,Amol Patil
+2026-10-18,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-17,2026-10-17,11:00 AM,12:00 PM,60,1 hour,3,104475,30,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-17,2026-10-17,11:00 AM,12:00 PM,60,1 hour,7,122586,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-17,2026-10-17,8:00 PM,9:00 PM,60,1 hour,3,104475,3,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-17,2026-10-17,8:00 PM,9:00 PM,60,1 hour,1,122586,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,258870,Deepak Verma
+2026-10-16,2026-10-16,11:00 AM,12:00 PM,60,1 hour,3,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-10-16,2026-10-16,8:00 PM,9:00 PM,60,1 hour,8,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-10-16,2026-10-16,8:00 PM,9:00 PM,60,1 hour,4,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-10-16,2026-10-16,8:00 PM,9:00 PM,60,1 hour,NULL,122586,120,171,21,1608,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Cancelled,258870,Deepak Verma
+2026-10-15,2026-10-15,10:00 AM,11:00 AM,60,1 hour,NULL,264,231,99,81,1608,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Cancelled,19554,Ananya Das
+2026-10-15,2026-10-15,10:00 AM,11:00 AM,60,1 hour,7,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-15,2026-10-15,10:00 AM,11:00 PM,780,13 hours,NULL,104475,126,162,132,1608,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Cancelled,213885,Rohan Verma
+2026-10-15,2026-10-15,11:00 AM,12:00 PM,60,1 hour,19,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-15,2026-10-15,11:00 AM,12:00 PM,60,1 hour,2,122586,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-15,2026-10-15,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-15,2026-10-15,8:00 PM,9:00 PM,60,1 hour,3,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-15,2026-10-15,8:00 PM,9:00 PM,60,1 hour,NULL,111936,246,171,21,1608,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Cancelled,227622,Prasanta Behera
+2026-10-15,2026-10-15,8:00 PM,9:00 PM,60,1 hour,18,115362,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-14,2026-10-14,11:00 AM,12:00 PM,60,1 hour,20,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-10-14,2026-10-14,11:00 AM,12:00 PM,60,1 hour,1,122586,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-10-13,2026-10-13,10:00 AM,11:00 AM,60,1 hour,5,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-10-13,2026-10-13,11:00 AM,12:00 PM,60,1 hour,7,104475,231,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-10-13,2026-10-13,11:00 AM,12:00 PM,60,1 hour,20,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-10-13,2026-10-13,11:06 AM,12:06 PM,60,1 hour,12,111936,249,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,227622,Prasanta Behera
+2026-10-13,2026-10-13,7:00 PM,8:00 PM,60,1 hour,5,97878,45,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-10-13,2026-10-13,8:00 PM,9:00 PM,60,1 hour,14,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-10-13,2026-10-13,8:00 PM,9:00 PM,60,1 hour,2,121698,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,257187,Ritesh Kulkarni
+2026-10-12,2026-10-12,10:00 AM,11:00 AM,60,1 hour,15,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-12,2026-10-12,11:00 AM,12:00 PM,60,1 hour,5,111936,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,227622,Prasanta Behera
+2026-10-12,2026-10-12,11:00 AM,12:00 PM,60,1 hour,12,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-10-12,2026-10-12,11:00 AM,12:00 PM,60,1 hour,1,122586,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-10-12,2026-10-12,12:00 PM,12:00 PM,0,0 hours,NULL,115362,234,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,238092,Amol Patil
+2026-10-12,2026-10-12,8:00 PM,9:00 PM,60,1 hour,11,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-12,2026-10-12,8:00 PM,9:00 PM,60,1 hour,7,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-12,2026-10-12,8:00 PM,9:00 PM,60,1 hour,22,115362,246,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-10-11,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-10,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-09,2026-10-09,11:00 AM,12:00 PM,60,1 hour,3,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-10-09,2026-10-09,11:00 AM,12:00 PM,60,1 hour,5,122586,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,258870,Deepak Verma
+2026-10-09,2026-10-09,8:00 PM,9:00 PM,60,1 hour,10,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-10-09,2026-10-09,8:00 PM,9:00 PM,60,1 hour,1,122586,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-08,2026-10-08,11:00 AM,12:00 PM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-08,2026-10-08,11:00 AM,12:00 PM,60,1 hour,NULL,97878,42,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-10-08,2026-10-08,11:00 AM,12:00 PM,60,1 hour,13,115362,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-08,2026-10-08,11:00 AM,12:00 PM,60,1 hour,1,122586,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-08,2026-10-08,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-08,2026-10-08,8:00 PM,9:00 PM,60,1 hour,8,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-10-08,2026-10-08,8:00 PM,9:00 PM,60,1 hour,3,111936,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-10-08,2026-10-08,8:00 PM,9:00 PM,60,1 hour,13,115362,246,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,238092,Amol Patil
+2026-10-07,2026-10-07,11:00 AM,12:00 PM,60,1 hour,11,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-10-07,2026-10-07,11:00 AM,12:00 PM,60,1 hour,1,122586,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-10-07,2026-10-07,8:00 PM,9:00 PM,60,1 hour,10,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-10-06,2026-10-06,11:00 AM,12:00 PM,60,1 hour,16,111936,249,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,227622,Prasanta Behera
+2026-10-06,2026-10-06,11:00 AM,12:00 PM,60,1 hour,12,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-10-06,2026-10-06,8:00 PM,9:00 PM,60,1 hour,10,104475,231,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-10-06,2026-10-06,8:00 PM,9:00 PM,60,1 hour,17,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-10-05,2026-10-05,11:00 AM,12:00 PM,60,1 hour,17,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-10-05,2026-10-05,11:00 AM,12:00 PM,60,1 hour,1,122586,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-10-05,2026-10-05,8:00 PM,9:00 PM,60,1 hour,5,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-05,2026-10-05,8:00 PM,9:00 PM,60,1 hour,3,111936,234,162,126,1605,B.Voc- Digital Manufacturing (3 Years),Digital Business Operations,Conducted,227622,Prasanta Behera
+2026-10-05,2026-10-05,8:00 PM,9:00 PM,60,1 hour,17,115362,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-10-04,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-03,2026-10-03,11:00 AM,12:00 PM,60,1 hour,1,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-03,2026-10-03,11:00 AM,12:00 PM,60,1 hour,1,122586,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-03,2026-10-03,8:00 PM,9:00 PM,60,1 hour,1,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-10-03,2026-10-03,8:00 PM,9:00 PM,60,1 hour,1,111936,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-10-02,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-10-01,2026-10-01,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-10-01,2026-10-01,11:00 AM,12:00 PM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-01,2026-10-01,11:00 AM,12:00 PM,60,1 hour,16,115362,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-10-01,2026-10-01,11:00 AM,12:00 PM,60,1 hour,2,122586,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-10-01,2026-10-01,8:00 PM,9:00 PM,60,1 hour,3,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-10-01,2026-10-01,8:00 PM,9:00 PM,60,1 hour,1,111936,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-10-01,2026-10-01,8:00 PM,9:00 PM,60,1 hour,10,115362,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-09-30,2026-09-30,11:00 AM,12:00 PM,60,1 hour,10,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-09-30,2026-09-30,8:00 PM,9:00 PM,60,1 hour,5,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-09-30,2026-09-30,8:00 PM,9:00 PM,60,1 hour,1,121698,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,257187,Ritesh Kulkarni
+2026-09-30,2026-09-30,8:00 PM,9:00 PM,60,1 hour,1,122586,42,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-09-29,2026-09-29,11:00 AM,12:00 PM,60,1 hour,1,104475,231,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-09-29,2026-09-29,11:00 AM,12:00 PM,60,1 hour,3,111936,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-09-29,2026-09-29,11:00 AM,12:00 PM,60,1 hour,12,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-09-29,2026-09-29,7:00 PM,8:00 PM,60,1 hour,5,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-09-29,2026-09-29,8:00 PM,9:00 PM,60,1 hour,2,111936,249,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,227622,Prasanta Behera
+2026-09-29,2026-09-29,8:00 PM,9:00 PM,60,1 hour,20,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-09-28,2026-09-28,11:00 AM,12:00 PM,60,1 hour,4,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-09-28,2026-09-28,8:00 PM,9:00 PM,60,1 hour,14,115362,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-09-28,2026-09-28,8:00 PM,9:00 PM,60,1 hour,1,122586,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-09-27,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-26,2026-09-26,11:00 AM,12:00 PM,60,1 hour,1,122586,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-09-26,2026-09-26,8:00 PM,9:00 PM,60,1 hour,3,111936,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-09-25,2026-09-25,8:00 PM,9:00 PM,60,1 hour,NULL,115362,246,162,123,1608,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Cancelled,238092,Amol Patil
+2026-09-25,2026-09-25,8:00 PM,9:00 PM,60,1 hour,1,122586,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,258870,Deepak Verma
+2026-09-24,2026-09-24,7:00 PM,8:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-09-24,2026-09-24,8:00 PM,9:00 PM,60,1 hour,4,111936,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-09-23,2026-09-23,11:00 AM,12:00 PM,60,1 hour,6,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-09-23,2026-09-23,8:00 PM,9:00 PM,60,1 hour,1,122586,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,258870,Deepak Verma
+2026-09-22,2026-09-22,8:00 PM,9:00 PM,60,1 hour,NULL,111936,231,162,39,1608,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,227622,Prasanta Behera
+2026-09-21,2026-09-21,11:00 AM,12:00 PM,60,1 hour,12,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-09-21,2026-09-21,8:00 PM,9:00 PM,60,1 hour,1,111936,126,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-09-21,2026-09-21,8:00 PM,9:00 PM,60,1 hour,12,115362,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-09-20,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-19,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-18,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-17,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-16,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-15,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-14,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-13,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-12,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-11,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-10,2026-09-10,8:00 PM,9:00 PM,60,1 hour,1,309,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-09-09,2026-09-09,11:00 AM,12:00 PM,60,1 hour,6,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-09-09,2026-09-09,8:00 PM,9:00 PM,60,1 hour,5,309,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-09-08,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-07,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-06,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-09-05,2026-09-05,11:00 AM,12:00 PM,60,1 hour,2,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-09-05,2026-09-05,8:00 PM,9:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-09-05,2026-09-05,8:00 PM,9:00 PM,60,1 hour,3,111936,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-09-04,2026-09-04,11:00 AM,12:00 PM,60,1 hour,1,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-09-03,2026-09-03,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-09-03,2026-09-03,11:00 AM,12:00 PM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-09-03,2026-09-03,11:00 AM,12:00 PM,60,1 hour,NULL,34926,234,171,18,1608,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Cancelled,129864,Rohit Srivastava
+2026-09-03,2026-09-03,11:00 AM,12:00 PM,60,1 hour,20,115362,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-09-03,2026-09-03,8:00 PM,9:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-09-03,2026-09-03,8:00 PM,9:00 PM,60,1 hour,5,309,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-09-03,2026-09-03,8:00 PM,9:00 PM,60,1 hour,27,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-09-03,2026-09-03,8:00 PM,9:00 PM,60,1 hour,1,111936,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,227622,Prasanta Behera
+2026-09-03,2026-09-03,8:00 PM,9:00 PM,60,1 hour,NULL,115362,246,162,123,1608,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Cancelled,238092,Amol Patil
+2026-09-02,2026-09-02,12:00 PM,1:00 PM,60,1 hour,1,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-09-02,2026-09-02,8:00 PM,9:00 PM,60,1 hour,15,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-09-02,2026-09-02,8:00 PM,9:00 PM,60,1 hour,1,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-09-01,2026-09-01,10:00 AM,11:00 AM,60,1 hour,7,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-09-01,2026-09-01,11:00 AM,12:00 PM,60,1 hour,1,104475,231,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-09-01,2026-09-01,11:00 AM,12:00 PM,60,1 hour,22,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-09-01,2026-09-01,7:00 PM,8:00 PM,60,1 hour,15,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-09-01,2026-09-01,8:00 PM,9:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-09-01,2026-09-01,8:00 PM,9:00 PM,60,1 hour,2,111936,249,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,227622,Prasanta Behera
+2026-08-31,2026-08-31,10:00 AM,11:00 AM,60,1 hour,7,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-31,2026-08-31,11:00 AM,12:00 PM,60,1 hour,23,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-08-31,2026-08-31,8:00 PM,9:00 PM,60,1 hour,NULL,97878,285,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-08-31,2026-08-31,8:00 PM,9:00 PM,60,1 hour,2,111936,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-08-31,2026-08-31,8:00 PM,9:00 PM,60,1 hour,22,115362,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-08-30,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-29,2026-08-29,11:00 AM,12:00 PM,60,1 hour,3,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-08-29,2026-08-29,8:00 PM,9:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-08-29,2026-08-29,8:00 PM,9:00 PM,60,1 hour,6,111936,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-08-28,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-27,2026-08-27,10:00 AM,11:00 AM,60,1 hour,7,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-27,2026-08-27,11:00 AM,12:00 PM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-08-27,2026-08-27,11:00 AM,12:00 PM,60,1 hour,9,115362,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-08-27,2026-08-27,8:00 PM,9:00 PM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-08-27,2026-08-27,8:00 PM,9:00 PM,60,1 hour,15,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-27,2026-08-27,8:00 PM,9:00 PM,60,1 hour,18,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-27,2026-08-27,8:00 PM,9:00 PM,60,1 hour,NULL,111936,246,171,18,1608,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Cancelled,227622,Prasanta Behera
+2026-08-27,2026-08-27,8:00 PM,9:00 PM,60,1 hour,24,115362,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-08-26,2026-08-26,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,171,6,1608,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Cancelled,202404,Rajesh Gupta
+2026-08-26,2026-08-26,11:00 AM,12:00 PM,60,1 hour,1,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-26,2026-08-26,8:00 PM,9:00 PM,60,1 hour,1,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-26,2026-08-26,8:00 PM,9:00 PM,60,1 hour,5,104475,126,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-08-25,2026-08-25,10:00 AM,11:00 AM,60,1 hour,4,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-25,2026-08-25,11:00 AM,12:00 PM,60,1 hour,1,104475,231,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-08-25,2026-08-25,11:00 AM,12:00 PM,60,1 hour,13,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-08-25,2026-08-25,7:00 PM,8:00 PM,60,1 hour,17,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-25,2026-08-25,8:00 PM,9:00 PM,60,1 hour,NULL,111936,249,162,39,1608,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,227622,Prasanta Behera
+2026-08-25,2026-08-25,8:00 PM,9:00 PM,60,1 hour,18,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-08-24,2026-08-24,10:00 AM,11:00 AM,60,1 hour,8,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-24,2026-08-24,11:00 AM,12:00 PM,60,1 hour,12,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-08-24,2026-08-24,8:00 PM,9:00 PM,60,1 hour,15,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-24,2026-08-24,8:00 PM,9:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-08-24,2026-08-24,8:00 PM,9:00 PM,60,1 hour,1,111936,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-08-24,2026-08-24,8:00 PM,9:00 PM,60,1 hour,26,115362,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-08-23,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-22,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-21,2026-08-21,11:00 AM,12:00 PM,60,1 hour,1,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-08-21,2026-08-21,11:00 AM,12:00 PM,60,1 hour,2,309,45,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-21,2026-08-21,11:00 AM,12:00 PM,60,1 hour,24,115362,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-08-21,2026-08-21,8:00 PM,9:00 PM,60,1 hour,5,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-08-21,2026-08-21,8:00 PM,9:00 PM,60,1 hour,25,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-21,2026-08-21,8:00 PM,9:00 PM,60,1 hour,12,115362,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-08-20,2026-08-20,10:00 AM,11:00 AM,60,1 hour,6,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-20,2026-08-20,11:00 AM,12:00 PM,60,1 hour,1,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-08-20,2026-08-20,8:00 PM,9:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-08-20,2026-08-20,8:00 PM,9:00 PM,60,1 hour,1,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-20,2026-08-20,8:00 PM,9:00 PM,60,1 hour,1,111936,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-08-19,2026-08-19,11:00 AM,12:00 PM,60,1 hour,5,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-19,2026-08-19,11:00 AM,12:00 PM,60,1 hour,NULL,104475,231,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,213885,Rohan Verma
+2026-08-19,2026-08-19,11:00 AM,12:00 PM,60,1 hour,15,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-08-19,2026-08-19,8:00 PM,9:00 PM,60,1 hour,1,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-19,2026-08-19,8:00 PM,9:00 PM,60,1 hour,7,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-08-19,2026-08-19,8:00 PM,9:00 PM,60,1 hour,NULL,111936,249,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,227622,Prasanta Behera
+2026-08-18,2026-08-18,10:00 AM,11:00 AM,60,1 hour,7,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-18,2026-08-18,11:00 AM,12:00 PM,60,1 hour,1,104475,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,213885,Rohan Verma
+2026-08-18,2026-08-18,7:00 PM,8:00 PM,60,1 hour,13,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-18,2026-08-18,8:00 PM,9:00 PM,60,1 hour,23,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-08-17,2026-08-17,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-17,2026-08-17,11:00 AM,12:00 PM,60,1 hour,20,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-08-17,2026-08-17,8:00 PM,9:00 PM,60,1 hour,19,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-17,2026-08-17,8:00 PM,9:00 PM,60,1 hour,1,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-08-17,2026-08-17,8:00 PM,9:00 PM,60,1 hour,3,111936,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-08-17,2026-08-17,8:00 PM,9:00 PM,60,1 hour,18,115362,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,238092,Amol Patil
+2026-08-16,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-15,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-14,2026-08-14,11:00 AM,12:00 PM,60,1 hour,2,264,234,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-08-14,2026-08-14,11:00 AM,12:00 PM,60,1 hour,1,309,45,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-14,2026-08-14,8:00 PM,9:00 PM,60,1 hour,2,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-08-14,2026-08-14,8:00 PM,9:00 PM,60,1 hour,15,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-08-13,2026-08-13,10:00 AM,11:00 AM,60,1 hour,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-13,2026-08-13,11:00 AM,12:00 PM,60,1 hour,2,264,285,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-08-13,2026-08-13,8:00 PM,9:00 PM,60,1 hour,8,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-13,2026-08-13,8:00 PM,9:00 PM,60,1 hour,24,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-13,2026-08-13,8:00 PM,9:00 PM,60,1 hour,NULL,111936,315,171,21,1608,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Cancelled,227622,Prasanta Behera
+2026-08-12,2026-08-12,11:00 AM,12:00 PM,60,1 hour,6,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-12,2026-08-12,11:00 AM,12:00 PM,60,1 hour,2,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-08-12,2026-08-12,11:00 AM,12:00 PM,60,1 hour,1,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-08-12,2026-08-12,11:00 AM,12:00 PM,60,1 hour,14,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-08-12,2026-08-12,8:00 PM,9:00 PM,60,1 hour,8,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-12,2026-08-12,8:00 PM,9:00 PM,60,1 hour,1,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-08-12,2026-08-12,8:00 PM,9:00 PM,60,1 hour,NULL,111936,249,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,227622,Prasanta Behera
+2026-08-11,2026-08-11,10:00 AM,11:00 AM,60,1 hour,2,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-11,2026-08-11,11:00 AM,12:00 PM,60,1 hour,1,104475,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,213885,Rohan Verma
+2026-08-11,2026-08-11,7:00 PM,8:00 PM,60,1 hour,21,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-11,2026-08-11,8:00 PM,9:00 PM,60,1 hour,15,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-08-10,2026-08-10,10:00 AM,11:00 AM,60,1 hour,8,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-10,2026-08-10,11:00 AM,12:00 PM,60,1 hour,4,34926,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-08-10,2026-08-10,11:00 AM,12:00 PM,60,1 hour,17,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-08-10,2026-08-10,8:00 PM,9:00 PM,60,1 hour,20,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-10,2026-08-10,8:00 PM,9:00 PM,60,1 hour,2,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-08-10,2026-08-10,8:00 PM,9:00 PM,60,1 hour,4,111936,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-08-10,2026-08-10,8:00 PM,9:00 PM,60,1 hour,11,115362,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,238092,Amol Patil
+2026-08-09,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-08,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-07,2026-08-07,11:00 AM,12:00 PM,60,1 hour,NULL,264,234,171,18,1608,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Cancelled,19554,Ananya Das
+2026-08-07,2026-08-07,11:00 AM,12:00 PM,60,1 hour,3,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-07,2026-08-07,11:00 AM,12:00 PM,60,1 hour,5,34926,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,129864,Rohit Srivastava
+2026-08-07,2026-08-07,11:00 AM,12:00 PM,60,1 hour,12,115362,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-08-07,2026-08-07,8:00 PM,9:00 PM,60,1 hour,2,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-08-07,2026-08-07,8:00 PM,9:00 PM,60,1 hour,NULL,97878,126,162,132,1608,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Cancelled,202404,Rajesh Gupta
+2026-08-07,2026-08-07,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,51,1608,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,202464,Saurabh Choudhary
+2026-08-07,2026-08-07,8:00 PM,9:00 PM,60,1 hour,8,115362,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-08-06,2026-08-06,11:00 AM,12:00 PM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-08-06,2026-08-06,11:00 AM,12:00 PM,60,1 hour,2,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-08-06,2026-08-06,11:00 AM,12:00 PM,60,1 hour,2,34926,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-08-06,2026-08-06,11:00 AM,12:00 PM,60,1 hour,6,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-06,2026-08-06,8:00 PM,9:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-08-06,2026-08-06,8:00 PM,9:00 PM,60,1 hour,14,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-06,2026-08-06,8:00 PM,9:00 PM,60,1 hour,1,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-06,2026-08-06,8:00 PM,9:00 PM,60,1 hour,NULL,111936,246,171,18,1608,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Cancelled,227622,Prasanta Behera
+2026-08-05,2026-08-05,11:00 AM,12:00 PM,60,1 hour,1,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-05,2026-08-05,11:00 AM,12:00 PM,60,1 hour,4,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-08-05,2026-08-05,11:00 AM,12:00 PM,60,1 hour,6,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-08-05,2026-08-05,8:00 PM,9:00 PM,60,1 hour,2,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-08-05,2026-08-05,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,51,1608,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,202464,Saurabh Choudhary
+2026-08-05,2026-08-05,8:00 PM,9:00 PM,60,1 hour,1,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-08-05,2026-08-05,8:00 PM,9:00 PM,60,1 hour,NULL,111936,249,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,227622,Prasanta Behera
+2026-08-04,2026-08-04,10:00 AM,11:00 AM,60,1 hour,5,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-04,2026-08-04,11:00 AM,12:00 PM,60,1 hour,1,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-08-04,2026-08-04,11:00 AM,12:00 PM,60,1 hour,9,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-08-04,2026-08-04,8:00 PM,9:00 PM,60,1 hour,1,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-08-04,2026-08-04,8:00 PM,9:00 PM,60,1 hour,5,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-08-03,2026-08-03,10:00 AM,11:00 AM,60,1 hour,1,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-03,2026-08-03,11:00 AM,12:00 PM,60,1 hour,4,34926,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-08-03,2026-08-03,11:00 AM,12:00 PM,60,1 hour,NULL,97893,234,162,123,1608,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Cancelled,202464,Saurabh Choudhary
+2026-08-03,2026-08-03,11:00 AM,12:00 PM,60,1 hour,9,115362,45,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-08-03,2026-08-03,8:00 PM,9:00 PM,60,1 hour,34,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-08-03,2026-08-03,8:00 PM,9:00 PM,60,1 hour,3,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-08-03,2026-08-03,8:00 PM,9:00 PM,60,1 hour,5,111936,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-08-03,2026-08-03,8:00 PM,9:00 PM,60,1 hour,9,115362,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,238092,Amol Patil
+2026-08-02,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-08-01,2026-08-01,11:00 AM,12:00 PM,60,1 hour,2,34926,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,129864,Rohit Srivastava
+2026-08-01,2026-08-01,11:00 AM,12:00 PM,60,1 hour,5,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-08-01,2026-08-01,8:00 PM,9:00 PM,60,1 hour,5,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-08-01,2026-08-01,8:00 PM,9:00 PM,60,1 hour,1,111936,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-07-31,2026-07-31,11:00 AM,12:00 PM,60,1 hour,1,264,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,19554,Ananya Das
+2026-07-31,2026-07-31,11:00 AM,12:00 PM,60,1 hour,1,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-31,2026-07-31,11:00 AM,12:00 PM,60,1 hour,1,321,285,99,51,1605,B.Voc- Cloud Systems (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-31,2026-07-31,11:00 AM,12:00 PM,60,1 hour,4,34926,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,129864,Rohit Srivastava
+2026-07-31,2026-07-31,11:00 AM,12:00 PM,60,1 hour,7,115362,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-07-31,2026-07-31,8:00 PM,9:00 PM,60,1 hour,9,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-31,2026-07-31,8:00 PM,9:00 PM,60,1 hour,10,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-07-31,2026-07-31,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,51,1608,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,202464,Saurabh Choudhary
+2026-07-31,2026-07-31,8:00 PM,9:00 PM,60,1 hour,1,115362,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,238092,Amol Patil
+2026-07-30,2026-07-30,10:00 AM,11:00 AM,60,1 hour,6,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-30,2026-07-30,11:00 AM,12:00 PM,60,1 hour,1,264,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-07-30,2026-07-30,11:00 AM,12:00 PM,60,1 hour,6,34926,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-30,2026-07-30,8:00 PM,9:00 PM,60,1 hour,1,264,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-07-30,2026-07-30,8:00 PM,9:00 PM,60,1 hour,12,309,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-30,2026-07-30,8:00 PM,9:00 PM,60,1 hour,20,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-30,2026-07-30,8:00 PM,9:00 PM,60,1 hour,4,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-07-30,2026-07-30,8:00 PM,9:00 PM,60,1 hour,1,111936,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,227622,Prasanta Behera
+2026-07-29,2026-07-29,11:00 AM,12:00 PM,60,1 hour,2,309,9,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-29,2026-07-29,11:00 AM,12:00 PM,60,1 hour,1,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-29,2026-07-29,11:00 AM,12:00 PM,60,1 hour,3,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-07-29,2026-07-29,8:00 PM,9:00 PM,60,1 hour,1,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-29,2026-07-29,8:00 PM,9:00 PM,60,1 hour,NULL,97893,9,171,51,1608,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,202464,Saurabh Choudhary
+2026-07-29,2026-07-29,8:00 PM,9:00 PM,60,1 hour,6,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-07-29,2026-07-29,8:00 PM,9:00 PM,60,1 hour,NULL,111936,249,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,227622,Prasanta Behera
+2026-07-28,2026-07-28,10:00 AM,11:00 AM,60,1 hour,3,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-28,2026-07-28,11:00 AM,12:00 PM,60,1 hour,7,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-07-28,2026-07-28,7:00 PM,8:00 PM,60,1 hour,13,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-28,2026-07-28,8:00 PM,9:00 PM,60,1 hour,2,115362,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-07-27,2026-07-27,10:00 AM,11:00 AM,60,1 hour,12,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-27,2026-07-27,11:00 AM,12:00 PM,60,1 hour,3,34926,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-07-27,2026-07-27,11:00 AM,12:00 PM,60,1 hour,NULL,97893,234,162,123,1608,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Cancelled,202464,Saurabh Choudhary
+2026-07-27,2026-07-27,11:00 AM,12:00 PM,60,1 hour,1,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-07-27,2026-07-27,8:00 PM,9:00 PM,60,1 hour,22,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-27,2026-07-27,8:00 PM,9:00 PM,60,1 hour,2,111936,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-07-27,2026-07-27,8:00 PM,9:00 PM,60,1 hour,1,115362,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,238092,Amol Patil
+2026-07-26,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-07-25,2026-07-25,11:00 AM,12:00 PM,60,1 hour,1,34926,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,129864,Rohit Srivastava
+2026-07-25,2026-07-25,11:00 AM,12:00 PM,60,1 hour,2,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-07-25,2026-07-25,8:00 PM,9:00 PM,60,1 hour,2,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-07-25,2026-07-25,8:00 PM,9:00 PM,60,1 hour,NULL,111936,126,171,21,1608,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Cancelled,227622,Prasanta Behera
+2026-07-24,2026-07-24,11:00 AM,12:00 PM,60,1 hour,1,264,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,19554,Ananya Das
+2026-07-24,2026-07-24,11:00 AM,12:00 PM,60,1 hour,1,309,9,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-24,2026-07-24,11:00 AM,12:00 PM,60,1 hour,6,34926,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,129864,Rohit Srivastava
+2026-07-24,2026-07-24,8:00 PM,9:00 PM,60,1 hour,6,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-24,2026-07-24,8:00 PM,9:00 PM,60,1 hour,25,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-07-24,2026-07-24,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-07-23,2026-07-23,10:00 AM,11:00 AM,60,1 hour,38,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-23,2026-07-23,10:00 AM,11:00 AM,60,1 hour,1,115362,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,238092,Amol Patil
+2026-07-23,2026-07-23,11:00 AM,12:00 PM,60,1 hour,1,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-23,2026-07-23,11:00 AM,12:00 PM,60,1 hour,2,34926,120,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-23,2026-07-23,11:00 AM,12:00 PM,60,1 hour,1,104475,126,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,213885,Rohan Verma
+2026-07-23,2026-07-23,7:00 PM,9:00 PM,120,2 hours,1,115362,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,238092,Amol Patil
+2026-07-23,2026-07-23,8:00 PM,9:00 PM,60,1 hour,9,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-23,2026-07-23,8:00 PM,9:00 PM,60,1 hour,1,321,126,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,22146,Satyam Mohanty
+2026-07-23,2026-07-23,8:00 PM,9:00 PM,60,1 hour,38,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-23,2026-07-23,8:00 PM,9:00 PM,60,1 hour,NULL,111936,126,171,18,1608,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Cancelled,227622,Prasanta Behera
+2026-07-22,2026-07-22,11:00 AM,12:00 PM,60,1 hour,3,309,45,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-22,2026-07-22,11:00 AM,12:00 PM,60,1 hour,1,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-22,2026-07-22,11:00 AM,12:00 PM,60,1 hour,1,115362,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,238092,Amol Patil
+2026-07-22,2026-07-22,8:00 PM,9:00 PM,60,1 hour,1,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-22,2026-07-22,8:00 PM,9:00 PM,60,1 hour,NULL,97893,9,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-07-22,2026-07-22,8:00 PM,9:00 PM,60,1 hour,7,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-07-21,2026-07-21,10:00 AM,11:00 AM,60,1 hour,12,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-21,2026-07-21,11:00 AM,12:00 PM,60,1 hour,1,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-07-21,2026-07-21,11:00 AM,12:00 PM,60,1 hour,1,115362,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,238092,Amol Patil
+2026-07-21,2026-07-21,7:00 PM,8:00 PM,60,1 hour,1,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-21,2026-07-21,8:00 PM,9:00 PM,60,1 hour,2,321,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,22146,Satyam Mohanty
+2026-07-21,2026-07-21,8:00 PM,9:00 PM,60,1 hour,1,111936,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,227622,Prasanta Behera
+2026-07-20,2026-07-20,10:00 AM,11:00 AM,60,1 hour,13,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-20,2026-07-20,11:00 AM,12:00 PM,60,1 hour,4,34926,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-07-20,2026-07-20,11:00 AM,12:00 PM,60,1 hour,60,97893,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,202464,Saurabh Choudhary
+2026-07-20,2026-07-20,11:00 AM,12:00 PM,60,1 hour,1,115362,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,238092,Amol Patil
+2026-07-20,2026-07-20,8:00 PM,9:00 PM,60,1 hour,1,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-20,2026-07-20,8:00 PM,9:00 PM,60,1 hour,15,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-07-20,2026-07-20,8:00 PM,9:00 PM,60,1 hour,3,111936,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,227622,Prasanta Behera
+2026-07-20,2026-07-20,8:00 PM,9:00 PM,60,1 hour,NULL,115362,258,171,51,1608,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,238092,Amol Patil
+2026-07-19,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-07-18,2026-07-18,11:00 AM,12:00 PM,60,1 hour,3,34926,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,129864,Rohit Srivastava
+2026-07-18,2026-07-18,11:00 AM,12:00 PM,60,1 hour,1,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-07-18,2026-07-18,8:00 PM,9:00 PM,60,1 hour,9,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-07-17,2026-07-17,11:00 AM,12:00 PM,60,1 hour,1,264,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,19554,Ananya Das
+2026-07-17,2026-07-17,11:00 AM,12:00 PM,60,1 hour,11,309,9,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-17,2026-07-17,11:00 AM,12:00 PM,60,1 hour,4,34926,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,129864,Rohit Srivastava
+2026-07-17,2026-07-17,8:00 PM,9:00 PM,60,1 hour,6,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-17,2026-07-17,8:00 PM,9:00 PM,60,1 hour,17,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-07-17,2026-07-17,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-07-16,2026-07-16,10:00 AM,11:00 AM,60,1 hour,NULL,264,231,99,81,1608,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Cancelled,19554,Ananya Das
+2026-07-16,2026-07-16,10:00 AM,11:00 AM,60,1 hour,1,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-16,2026-07-16,11:00 AM,12:00 PM,60,1 hour,1,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-16,2026-07-16,11:00 AM,12:00 PM,60,1 hour,4,34926,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-16,2026-07-16,11:00 AM,12:00 PM,60,1 hour,5,104475,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,213885,Rohan Verma
+2026-07-16,2026-07-16,7:00 PM,8:00 PM,60,1 hour,NULL,264,249,99,81,1608,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Cancelled,19554,Ananya Das
+2026-07-16,2026-07-16,8:00 PM,9:00 PM,60,1 hour,3,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-16,2026-07-16,8:00 PM,9:00 PM,60,1 hour,1,321,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,22146,Satyam Mohanty
+2026-07-16,2026-07-16,8:00 PM,9:00 PM,60,1 hour,18,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-15,2026-07-15,11:00 AM,12:00 PM,60,1 hour,2,264,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,19554,Ananya Das
+2026-07-15,2026-07-15,11:00 AM,12:00 PM,60,1 hour,NULL,321,42,162,51,1608,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,22146,Satyam Mohanty
+2026-07-15,2026-07-15,11:00 AM,12:00 PM,60,1 hour,NULL,97893,9,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-07-15,2026-07-15,8:00 PM,9:00 PM,60,1 hour,1,309,45,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-15,2026-07-15,8:00 PM,9:00 PM,60,1 hour,3,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-15,2026-07-15,8:00 PM,9:00 PM,60,1 hour,5,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-07-14,2026-07-14,10:00 AM,11:00 AM,60,1 hour,6,97878,231,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-14,2026-07-14,11:00 AM,12:00 PM,60,1 hour,1,264,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-07-14,2026-07-14,11:00 AM,12:00 PM,60,1 hour,9,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-07-14,2026-07-14,7:00 PM,8:00 PM,60,1 hour,4,97878,249,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-14,2026-07-14,8:00 PM,9:00 PM,60,1 hour,1,264,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-07-14,2026-07-14,8:00 PM,9:00 PM,60,1 hour,NULL,321,249,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,22146,Satyam Mohanty
+2026-07-13,2026-07-13,10:00 AM,11:00 AM,60,1 hour,6,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-13,2026-07-13,11:00 AM,12:00 PM,60,1 hour,NULL,264,231,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,19554,Ananya Das
+2026-07-13,2026-07-13,11:00 AM,12:00 PM,60,1 hour,3,34926,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-07-13,2026-07-13,11:00 AM,12:00 PM,60,1 hour,35,97893,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,202464,Saurabh Choudhary
+2026-07-13,2026-07-13,8:00 PM,9:00 PM,60,1 hour,NULL,264,258,171,51,1608,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,19554,Ananya Das
+2026-07-13,2026-07-13,8:00 PM,9:00 PM,60,1 hour,22,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-13,2026-07-13,8:00 PM,9:00 PM,60,1 hour,2,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-07-12,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-07-11,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-07-10,2026-07-10,11:00 AM,12:00 PM,60,1 hour,1,264,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,19554,Ananya Das
+2026-07-10,2026-07-10,11:00 AM,12:00 PM,60,1 hour,7,309,9,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-10,2026-07-10,11:00 AM,12:00 PM,60,1 hour,3,34926,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,129864,Rohit Srivastava
+2026-07-10,2026-07-10,8:00 PM,9:00 PM,60,1 hour,2,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-10,2026-07-10,8:00 PM,9:00 PM,60,1 hour,32,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-07-10,2026-07-10,8:00 PM,9:00 PM,60,1 hour,60,97893,45,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,202464,Saurabh Choudhary
+2026-07-09,2026-07-09,10:00 AM,11:00 AM,60,1 hour,NULL,264,42,99,87,1608,B.Voc- Cloud Systems (3 Years),Motor Vehicle Technology - II,Cancelled,19554,Ananya Das
+2026-07-09,2026-07-09,10:00 AM,11:00 AM,60,1 hour,7,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-09,2026-07-09,11:00 AM,12:00 PM,60,1 hour,1,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-09,2026-07-09,11:00 AM,12:00 PM,60,1 hour,3,34926,42,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-09,2026-07-09,11:00 AM,12:00 PM,60,1 hour,4,104475,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,213885,Rohan Verma
+2026-07-09,2026-07-09,3:03 PM,4:03 PM,60,1 hour,NULL,309,285,162,51,1608,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,22134,Debashish Pradhan
+2026-07-09,2026-07-09,7:00 PM,8:00 PM,60,1 hour,NULL,264,285,99,87,1608,B.Voc- Cloud Systems (3 Years),Motor Vehicle Technology - II,Cancelled,19554,Ananya Das
+2026-07-09,2026-07-09,7:00 PM,8:00 PM,60,1 hour,28,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-09,2026-07-09,8:00 PM,9:00 PM,60,1 hour,3,321,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,22146,Satyam Mohanty
+2026-07-08,2026-07-08,11:00 AM,12:00 PM,60,1 hour,2,264,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,19554,Ananya Das
+2026-07-08,2026-07-08,11:00 AM,12:00 PM,60,1 hour,3,309,45,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-08,2026-07-08,11:00 AM,12:00 PM,60,1 hour,1,321,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-08,2026-07-08,8:00 PM,9:00 PM,60,1 hour,2,309,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-08,2026-07-08,8:00 PM,9:00 PM,60,1 hour,NULL,97893,9,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-07-08,2026-07-08,8:00 PM,9:00 PM,60,1 hour,4,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-07-07,2026-07-07,10:00 AM,11:00 AM,60,1 hour,1,97878,42,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-07,2026-07-07,11:00 AM,12:00 PM,60,1 hour,1,264,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-07-07,2026-07-07,11:00 AM,12:00 PM,60,1 hour,2,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-07-07,2026-07-07,7:00 PM,8:00 PM,60,1 hour,18,97878,285,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-07-07,2026-07-07,8:00 PM,9:00 PM,60,1 hour,1,264,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-07-07,2026-07-07,8:00 PM,9:00 PM,60,1 hour,8,321,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,22146,Satyam Mohanty
+2026-07-06,2026-07-06,10:00 AM,11:00 AM,60,1 hour,2,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-06,2026-07-06,11:00 AM,12:00 PM,60,1 hour,1,264,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,19554,Ananya Das
+2026-07-06,2026-07-06,11:00 AM,12:00 PM,60,1 hour,1,34926,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-07-06,2026-07-06,11:00 AM,12:00 PM,60,1 hour,16,97893,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,202464,Saurabh Choudhary
+2026-07-06,2026-07-06,8:00 PM,9:00 PM,60,1 hour,1,264,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,19554,Ananya Das
+2026-07-06,2026-07-06,8:00 PM,9:00 PM,60,1 hour,2,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-06,2026-07-06,8:00 PM,9:00 PM,60,1 hour,2,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-07-05,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-07-04,2026-07-04,11:00 AM,12:00 PM,60,1 hour,3,34926,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,129864,Rohit Srivastava
+2026-07-04,2026-07-04,11:00 AM,12:00 PM,60,1 hour,NULL,104475,258,171,51,1608,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Cancelled,213885,Rohan Verma
+2026-07-04,2026-07-04,8:00 PM,9:00 PM,60,1 hour,1,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-07-03,2026-07-03,11:00 AM,12:00 PM,60,1 hour,2,264,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,19554,Ananya Das
+2026-07-03,2026-07-03,11:00 AM,12:00 PM,60,1 hour,2,309,9,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-03,2026-07-03,11:00 AM,12:00 PM,60,1 hour,5,34926,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,129864,Rohit Srivastava
+2026-07-03,2026-07-03,8:00 PM,9:00 PM,60,1 hour,2,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-03,2026-07-03,8:00 PM,9:00 PM,60,1 hour,7,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-07-03,2026-07-03,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-07-02,2026-07-02,10:00 AM,11:00 AM,60,1 hour,3,264,42,99,87,1605,B.Voc- Cloud Systems (3 Years),Motor Vehicle Technology - II,Conducted,19554,Ananya Das
+2026-07-02,2026-07-02,10:00 AM,11:00 AM,60,1 hour,7,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-02,2026-07-02,11:00 AM,12:00 PM,60,1 hour,1,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-02,2026-07-02,11:00 AM,12:00 PM,60,1 hour,3,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-07-02,2026-07-02,11:00 AM,12:00 PM,60,1 hour,NULL,104475,234,162,123,1608,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Cancelled,213885,Rohan Verma
+2026-07-02,2026-07-02,7:00 PM,8:00 PM,60,1 hour,1,264,285,99,87,1605,B.Voc- Cloud Systems (3 Years),Motor Vehicle Technology - II,Conducted,19554,Ananya Das
+2026-07-02,2026-07-02,8:00 PM,9:00 PM,60,1 hour,2,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-02,2026-07-02,8:00 PM,9:00 PM,60,1 hour,3,321,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,22146,Satyam Mohanty
+2026-07-02,2026-07-02,8:00 PM,9:00 PM,60,1 hour,7,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-07-01,2026-07-01,11:00 AM,12:00 PM,60,1 hour,4,264,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,19554,Ananya Das
+2026-07-01,2026-07-01,11:00 AM,12:00 PM,60,1 hour,1,309,9,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-07-01,2026-07-01,11:00 AM,12:00 PM,60,1 hour,2,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-07-01,2026-07-01,8:00 PM,9:00 PM,60,1 hour,16,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-07-01,2026-07-01,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-07-01,2026-07-01,8:00 PM,9:00 PM,60,1 hour,5,104475,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-06-30,2026-06-30,10:00 AM,11:00 AM,60,1 hour,NULL,97878,42,99,81,1608,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Cancelled,202404,Rajesh Gupta
+2026-06-30,2026-06-30,11:00 AM,12:00 PM,60,1 hour,1,264,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-06-30,2026-06-30,11:00 AM,12:00 PM,60,1 hour,18,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-06-30,2026-06-30,7:00 PM,8:00 PM,60,1 hour,5,97878,285,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-06-30,2026-06-30,8:00 PM,9:00 PM,60,1 hour,2,264,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-06-30,2026-06-30,8:00 PM,9:00 PM,60,1 hour,9,321,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,22146,Satyam Mohanty
+2026-06-29,2026-06-29,10:00 AM,11:00 AM,60,1 hour,6,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-29,2026-06-29,11:00 AM,12:00 PM,60,1 hour,1,264,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,19554,Ananya Das
+2026-06-29,2026-06-29,11:00 AM,12:00 PM,60,1 hour,1,34926,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-06-29,2026-06-29,11:00 AM,12:00 PM,60,1 hour,15,97893,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,202464,Saurabh Choudhary
+2026-06-29,2026-06-29,8:00 PM,9:00 PM,60,1 hour,1,264,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,19554,Ananya Das
+2026-06-29,2026-06-29,8:00 PM,9:00 PM,60,1 hour,7,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-29,2026-06-29,8:00 PM,9:00 PM,60,1 hour,18,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-06-28,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-06-27,2026-06-27,11:00 AM,12:00 PM,60,1 hour,1,34926,120,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,129864,Rohit Srivastava
+2026-06-27,2026-06-27,11:00 AM,12:00 PM,60,1 hour,2,104475,222,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-06-27,2026-06-27,8:00 PM,9:00 PM,60,1 hour,NULL,34368,126,171,21,1608,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Cancelled,129288,Mahesh Pawar
+2026-06-27,2026-06-27,8:00 PM,9:00 PM,60,1 hour,5,104475,258,171,51,1605,D.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,213885,Rohan Verma
+2026-06-26,2026-06-26,11:00 AM,12:00 PM,60,1 hour,2,264,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,19554,Ananya Das
+2026-06-26,2026-06-26,11:00 AM,12:00 PM,60,1 hour,3,309,9,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-06-26,2026-06-26,11:00 AM,12:00 PM,60,1 hour,5,34926,120,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,129864,Rohit Srivastava
+2026-06-26,2026-06-26,8:00 PM,9:00 PM,60,1 hour,3,34926,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-06-26,2026-06-26,8:00 PM,9:00 PM,60,1 hour,5,97878,126,162,132,1605,B.Voc- Digital Manufacturing (3 Years),Facilities & Environment Management,Conducted,202404,Rajesh Gupta
+2026-06-26,2026-06-26,8:00 PM,9:00 PM,60,1 hour,NULL,97893,45,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-06-25,2026-06-25,10:00 AM,11:00 AM,60,1 hour,1,264,42,99,87,1605,B.Voc- Cloud Systems (3 Years),Motor Vehicle Technology - II,Conducted,19554,Ananya Das
+2026-06-25,2026-06-25,10:00 AM,11:00 PM,780,13 hours,5,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-25,2026-06-25,11:00 AM,12:00 PM,60,1 hour,2,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-06-25,2026-06-25,11:00 AM,12:00 PM,60,1 hour,5,34926,234,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129864,Rohit Srivastava
+2026-06-25,2026-06-25,11:00 AM,12:00 PM,60,1 hour,2,104475,234,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,213885,Rohan Verma
+2026-06-25,2026-06-25,7:00 PM,8:00 PM,60,1 hour,1,264,285,99,87,1605,B.Voc- Cloud Systems (3 Years),Motor Vehicle Technology - II,Conducted,19554,Ananya Das
+2026-06-25,2026-06-25,8:00 PM,9:00 PM,60,1 hour,13,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-06-25,2026-06-25,8:00 PM,9:00 PM,60,1 hour,1,321,246,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,22146,Satyam Mohanty
+2026-06-25,2026-06-25,8:00 PM,9:00 PM,60,1 hour,3,34368,246,171,18,1605,D.Voc- Digital Manufacturing (3 Years),Information Technology Essentials,Conducted,129288,Mahesh Pawar
+2026-06-25,2026-06-25,8:00 PM,9:00 PM,60,1 hour,5,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-24,2026-06-24,11:00 AM,12:00 PM,60,1 hour,2,264,120,249,132,1605,B.Voc- Digital Manufacturing (2 Years),Facilities & Environment Management,Conducted,19554,Ananya Das
+2026-06-24,2026-06-24,11:00 AM,12:00 PM,60,1 hour,4,309,45,171,36,1605,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Conducted,22134,Debashish Pradhan
+2026-06-24,2026-06-24,11:00 AM,12:00 PM,60,1 hour,2,321,42,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-06-24,2026-06-24,8:00 AM,9:00 PM,780,13 hours,3,309,285,162,51,1605,B.Voc- Digital Manufacturing (3 Years),Career Launch Preparation,Conducted,22134,Debashish Pradhan
+2026-06-24,2026-06-24,8:00 PM,9:00 PM,60,1 hour,NULL,97893,9,171,36,1608,D.Voc- Digital Manufacturing (3 Years),Client Interaction Skills [Level-4],Cancelled,202464,Saurabh Choudhary
+2026-06-24,2026-06-24,8:00 PM,9:00 PM,60,1 hour,5,104475,126,249,132,1605,B.Voc- Digital Manufacturing (2 Years),Facilities & Environment Management,Conducted,213885,Rohan Verma
+2026-06-23,2026-06-23,10:00 AM,11:00 AM,60,1 hour,2,97878,42,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-06-23,2026-06-23,11:00 AM,12:00 PM,60,1 hour,1,264,120,378,21,1605,D.Voc- Digital Manufacturing (2 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-06-23,2026-06-23,11:00 AM,12:00 PM,60,1 hour,1,104475,231,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-06-23,2026-06-23,7:00 PM,8:00 PM,60,1 hour,1,97878,285,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,202404,Rajesh Gupta
+2026-06-23,2026-06-23,8:00 PM,9:00 PM,60,1 hour,2,264,126,378,21,1605,D.Voc- Digital Manufacturing (2 Years),Applied Business Concepts,Conducted,19554,Ananya Das
+2026-06-23,2026-06-23,8:00 PM,9:00 PM,60,1 hour,4,321,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,22146,Satyam Mohanty
+2026-06-22,2026-06-22,10:00 AM,11:00 AM,60,1 hour,7,97878,42,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-22,2026-06-22,11:00 AM,12:00 PM,60,1 hour,NULL,264,231,171,39,1608,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,19554,Ananya Das
+2026-06-22,2026-06-22,11:00 AM,12:00 PM,60,1 hour,4,34926,222,378,51,1605,D.Voc- Digital Manufacturing (2 Years),Career Launch Preparation,Conducted,129864,Rohit Srivastava
+2026-06-22,2026-06-22,11:00 AM,12:00 PM,60,1 hour,NULL,97893,246,249,123,1608,B.Voc- Digital Manufacturing (2 Years),Quantitative Reasoning,Cancelled,202464,Saurabh Choudhary
+2026-06-22,2026-06-22,8:00 PM,9:00 PM,60,1 hour,NULL,264,258,378,51,1608,D.Voc- Digital Manufacturing (2 Years),Career Launch Preparation,Cancelled,19554,Ananya Das
+2026-06-22,2026-06-22,8:00 PM,9:00 PM,60,1 hour,6,34368,234,249,123,1605,B.Voc- Digital Manufacturing (2 Years),Quantitative Reasoning,Conducted,129288,Mahesh Pawar
+2026-06-22,2026-06-22,8:00 PM,9:00 PM,60,1 hour,7,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-22,2026-06-22,8:00 PM,9:00 PM,60,1 hour,2,104475,249,171,39,1605,D.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,213885,Rohan Verma
+2026-06-21,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-06-20,2026-06-20,11:00 AM,12:00 PM,60,1 hour,1,34926,234,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,129864,Rohit Srivastava
+2026-06-20,2026-06-20,11:00 AM,12:00 PM,60,1 hour,1,104475,9,378,30,1605,D.Voc- Digital Manufacturing (2 Years),Operations Management Methods,Conducted,213885,Rohan Verma
+2026-06-20,2026-06-20,8:00 PM,9:00 PM,60,1 hour,NULL,34368,234,171,24,1608,D.Voc- Digital Manufacturing (3 Years),Resource Planning Essentials,Cancelled,129288,Mahesh Pawar
+2026-06-20,2026-06-20,8:00 PM,9:00 PM,60,1 hour,1,104475,42,171,30,1605,D.Voc- Digital Manufacturing (3 Years),Operations Management Methods,Conducted,213885,Rohan Verma
+2026-06-19,2026-06-19,11:00 AM,12:00 PM,60,1 hour,4,309,126,102,72,1605,D.Voc- Network Security (3 Years),Technical Drawing (Electrical),Conducted,22134,Debashish Pradhan
+2026-06-19,2026-06-19,11:00 AM,12:00 PM,60,1 hour,1,34926,120,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,129864,Rohit Srivastava
+2026-06-19,2026-06-19,8:00 PM,9:00 PM,60,1 hour,3,34926,234,171,33,1605,D.Voc- Digital Manufacturing (3 Years),Performance Measurement,Conducted,129864,Rohit Srivastava
+2026-06-19,2026-06-19,8:00 PM,9:00 PM,60,1 hour,9,97878,285,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,202404,Rajesh Gupta
+2026-06-18,2026-06-18,11:00 AM,12:00 PM,60,1 hour,1,34926,126,171,33,1605,D.Voc- Digital Manufacturing (3 Years),Performance Measurement,Conducted,129864,Rohit Srivastava
+2026-06-18,2026-06-18,12:00 PM,1:00 PM,60,1 hour,3,97878,285,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202404,Rajesh Gupta
+2026-06-18,2026-06-18,8:00 PM,9:00 PM,60,1 hour,2,309,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,22134,Debashish Pradhan
+2026-06-18,2026-06-18,8:00 PM,9:00 PM,60,1 hour,NULL,34368,120,171,24,1608,D.Voc- Digital Manufacturing (3 Years),Resource Planning Essentials,Cancelled,129288,Mahesh Pawar
+2026-06-17,2026-06-17,11:00 AM,12:00 PM,60,1 hour,3,309,126,102,72,1605,D.Voc- Network Security (3 Years),Technical Drawing (Electrical),Conducted,22134,Debashish Pradhan
+2026-06-17,2026-06-17,8:00 PM,9:00 PM,60,1 hour,1,309,126,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,22134,Debashish Pradhan
+2026-06-16,2026-06-16,11:00 AM,12:00 PM,60,1 hour,2,309,126,90,21,1605,Flexi MoU- Mechanical Maintenance Technician,Applied Business Concepts,Conducted,22134,Debashish Pradhan
+2026-06-16,2026-06-16,12:00 PM,1:00 PM,60,1 hour,2,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-15,2026-06-15,10:30 AM,11:30 AM,60,1 hour,6,97878,42,171,3,1605,D.Voc- Digital Manufacturing (3 Years),Digital Productivity Tools,Conducted,202404,Rajesh Gupta
+2026-06-15,2026-06-15,11:00 AM,12:00 PM,60,1 hour,4,34926,120,171,30,1605,D.Voc- Digital Manufacturing (3 Years),Operations Management Methods,Conducted,129864,Rohit Srivastava
+2026-06-15,2026-06-15,8:00 PM,9:00 PM,60,1 hour,3,34368,285,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,129288,Mahesh Pawar
+2026-06-14,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-06-13,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-06-12,2026-06-12,11:00 AM,12:00 PM,60,1 hour,2,264,126,171,33,1605,D.Voc- Digital Manufacturing (3 Years),Performance Measurement,Conducted,19554,Ananya Das
+2026-06-12,2026-06-12,11:00 AM,12:00 PM,60,1 hour,3,309,126,96,72,1605,B.Voc- Network Security (2 Years),Technical Drawing (Electrical),Conducted,22134,Debashish Pradhan
+2026-06-12,2026-06-12,11:00 AM,12:00 PM,60,1 hour,4,34926,126,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,129864,Rohit Srivastava
+2026-06-12,2026-06-12,11:00 AM,12:00 PM,60,1 hour,NULL,97893,120,162,135,1608,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Cancelled,202464,Saurabh Choudhary
+2026-06-12,2026-06-12,8:00 PM,9:00 PM,60,1 hour,4,97878,285,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,202404,Rajesh Gupta
+2026-06-12,2026-06-12,8:00 PM,9:00 PM,60,1 hour,NULL,97878,285,162,39,1608,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Cancelled,202404,Rajesh Gupta
+2026-06-11,2026-06-11,11:00 AM,12:00 PM,60,1 hour,1,264,120,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-06-11,2026-06-11,11:00 AM,12:00 PM,60,1 hour,2,321,120,102,51,1605,D.Voc- Network Security (3 Years),Career Launch Preparation,Conducted,22146,Satyam Mohanty
+2026-06-11,2026-06-11,11:00 AM,12:00 PM,60,1 hour,4,34926,42,171,33,1605,D.Voc- Digital Manufacturing (3 Years),Performance Measurement,Conducted,129864,Rohit Srivastava
+2026-06-11,2026-06-11,11:00 AM,12:00 PM,60,1 hour,4,97878,285,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202404,Rajesh Gupta
+2026-06-11,2026-06-11,8:00 PM,9:00 PM,60,1 hour,1,264,120,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-06-11,2026-06-11,8:00 PM,9:00 PM,60,1 hour,3,309,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,22134,Debashish Pradhan
+2026-06-11,2026-06-11,8:00 PM,9:00 PM,60,1 hour,3,321,249,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,22146,Satyam Mohanty
+2026-06-11,2026-06-11,8:00 PM,9:00 PM,60,1 hour,3,34368,42,171,33,1605,D.Voc- Digital Manufacturing (3 Years),Performance Measurement,Conducted,129288,Mahesh Pawar
+2026-06-10,2026-06-10,11:00 AM,12:00 PM,60,1 hour,3,264,45,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,19554,Ananya Das
+2026-06-10,2026-06-10,11:00 AM,12:00 PM,60,1 hour,4,309,126,102,72,1605,D.Voc- Network Security (3 Years),Technical Drawing (Electrical),Conducted,22134,Debashish Pradhan
+2026-06-10,2026-06-10,11:00 AM,12:00 PM,60,1 hour,NULL,321,120,102,51,1608,D.Voc- Network Security (3 Years),Career Launch Preparation,Cancelled,22146,Satyam Mohanty
+2026-06-10,2026-06-10,8:00 PM,9:00 PM,60,1 hour,2,309,246,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,22134,Debashish Pradhan
+2026-06-09,2026-06-09,11:00 AM,12:00 PM,60,1 hour,1,264,45,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,19554,Ananya Das
+2026-06-09,2026-06-09,11:00 AM,12:00 PM,60,1 hour,3,309,42,90,21,1605,Flexi MoU- Mechanical Maintenance Technician,Applied Business Concepts,Conducted,22134,Debashish Pradhan
+2026-06-09,2026-06-09,11:00 AM,12:00 PM,60,1 hour,34,97893,120,162,135,1605,B.Voc- Digital Manufacturing (3 Years),Business Information Systems,Conducted,202464,Saurabh Choudhary
+2026-06-09,2026-06-09,12:00 PM,1:00 PM,60,1 hour,4,97878,285,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,202404,Rajesh Gupta
+2026-06-09,2026-06-09,8:00 PM,9:00 PM,60,1 hour,1,264,45,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,19554,Ananya Das
+2026-06-09,2026-06-09,8:00 PM,9:00 PM,60,1 hour,3,321,120,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,22146,Satyam Mohanty
+2026-06-08,2026-06-08,11:00 AM,12:00 PM,60,1 hour,2,264,285,162,39,1605,B.Voc- Digital Manufacturing (3 Years),Service Workflow Management,Conducted,19554,Ananya Das
+2026-06-08,2026-06-08,11:00 AM,12:00 PM,60,1 hour,2,321,120,96,150,1605,B.Voc- Network Security (2 Years),Personality Development & Behavioural Science,Conducted,22146,Satyam Mohanty
+2026-06-08,2026-06-08,11:00 AM,12:00 PM,60,1 hour,4,34926,120,171,30,1605,D.Voc- Digital Manufacturing (3 Years),Operations Management Methods,Conducted,129864,Rohit Srivastava
+2026-06-08,2026-06-08,11:00 AM,12:00 PM,60,1 hour,3,97878,285,171,3,1605,D.Voc- Digital Manufacturing (3 Years),Digital Productivity Tools,Conducted,202404,Rajesh Gupta
+2026-06-08,2026-06-08,11:00 AM,12:00 PM,60,1 hour,4,97893,120,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,202464,Saurabh Choudhary
+2026-06-08,2026-06-08,8:00 PM,9:00 PM,60,1 hour,2,264,45,171,30,1605,D.Voc- Digital Manufacturing (3 Years),Operations Management Methods,Conducted,19554,Ananya Das
+2026-06-08,2026-06-08,8:00 PM,9:00 PM,60,1 hour,2,34368,126,162,84,1605,B.Voc- Digital Manufacturing (3 Years),Information Visualization,Conducted,129288,Mahesh Pawar
+2026-06-07,NULL,NULL,NULL,NULL,NULL,NULL,,,,,,,,NULL,,NULL NULL
+2026-06-06,2026-06-06,11:00 AM,12:00 PM,60,1 hour,2,34926,120,171,6,1605,D.Voc- Digital Manufacturing (3 Years),Inventory & Logistics Coordination,Conducted,129864,Rohit Srivastava
+2026-06-05,2026-06-05,11:00 AM,12:00 PM,60,1 hour,1,264,285,171,33,1605,D.Voc- Digital Manufacturing (3 Years),Performance Measurement,Conducted,19554,Ananya Das
+2026-06-05,2026-06-05,11:00 AM,12:00 PM,60,1 hour,4,309,126,96,72,1605,B.Voc- Network Security (2 Years),Technical Drawing (Electrical),Conducted,22134,Debashish Pradhan
+2026-06-05,2026-06-05,11:00 AM,12:00 PM,60,1 hour,3,34926,120,162,123,1605,B.Voc- Digital Manufacturing (3 Years),Quantitative Reasoning,Conducted,129864,Rohit Srivastava
+2026-06-05,2026-06-05,8:00 PM,9:00 PM,60,1 hour,NULL,321,234,96,69,1608,B.Voc- Network Security (2 Years),Fundamentals of Domestic and Industrial Wiring,Cancelled,22146,Satyam Mohanty
+2026-06-04,2026-06-04,11:00 AM,12:00 PM,60,1 hour,1,264,42,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-06-04,2026-06-04,11:00 AM,12:00 PM,60,1 hour,2,34926,42,171,33,1605,D.Voc- Digital Manufacturing (3 Years),Performance Measurement,Conducted,129864,Rohit Srivastava
+2026-06-04,2026-06-04,8:00 PM,9:00 PM,60,1 hour,2,264,42,99,81,1605,B.Voc- Cloud Systems (3 Years),Client Service Management-I,Conducted,19554,Ananya Das
+2026-06-04,2026-06-04,8:00 PM,9:00 PM,60,1 hour,2,309,9,171,21,1605,D.Voc- Digital Manufacturing (3 Years),Applied Business Concepts,Conducted,22134,Debashish Pradhan
+2026-06-04,2026-06-04,8:00 PM,9:00 PM,60,1 hour,1,321,126,162,48,1605,B.Voc- Digital Manufacturing (3 Years),Service Quality Improvement Methods,Conducted,22146,Satyam Mohanty
